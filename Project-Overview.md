@@ -1,11 +1,11 @@
 ### Main components
 
-1. [Home feed](#home-feed)
-2. Section feed
-3. Article page
-4. Video page
-5. Static page (about, contact, etc)
-6. Photo galleries
+1. [Home feed](#1-home-feed)
+2. [Section feed](#2-section-feed)
+3. [Article page](#3-article-page)
+4. [Video page](#4-video-page)
+5. [Static page](#5-static-page) (about, contact, etc)
+6. [Photo gallery](#6-photo-gallery)
 
 ### Other components
 
