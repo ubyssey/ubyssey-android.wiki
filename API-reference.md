@@ -36,4 +36,19 @@ Returns article listing representing the most recent articles related to the giv
 
 Returns article listing of articles related to the article with the given ID.
 
+## Images
+
+**GET** `images/IMAGE-ID`
+
+Returns image instance with given ID.
+
+***
+
+**GET** `images/gallery/GALLERY-ID`
+
+Returns gallery instance with given ID. Includes image listing of images in the gallery.
+
+
+
+
 
