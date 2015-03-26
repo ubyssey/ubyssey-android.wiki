@@ -25,6 +25,7 @@ Returns article listing representing the most recent and relevant articles in th
 ***
 
 **GET** `articles/topic`
+
 Parameters:
 * name - name of topic to search by
 
