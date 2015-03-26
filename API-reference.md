@@ -32,7 +32,7 @@ Returns article listing representing the most recent articles related to the giv
 
 ***
 
-**GET** `articles/related/ARTICLE-ID`
+**GET** `articles/ARTICLE-ID/related`
 
 Returns article listing of articles related to the article with the given ID.
 
