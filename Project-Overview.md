@@ -1,6 +1,6 @@
 ### Main components
 
-1. Home feed
+1. [Home feed](#home-feed)
 2. Section feed
 3. Article page
 4. Video page
