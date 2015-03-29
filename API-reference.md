@@ -16,6 +16,8 @@ Parameters:
 
 Returns article listing representing the most recent and relevant articles in the given section for the given timestamp.
 
+
+
 ## Articles
 
 **GET** `articles/ARTICLE-ID`
