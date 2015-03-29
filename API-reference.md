@@ -14,7 +14,7 @@ Returns resource listing representing the most recent and relevant articles, pho
 Parameters:
 * timestamp (optional) - format ???, default: `current_time`
 
-Returns article listing representing the most recent and relevant articles in the given section for the given timestamp.
+Returns resource listing representing the most recent and relevant articles, photos, and videos in the given section for the given timestamp.
 
 ## Articles
 
