@@ -9,7 +9,7 @@ Returns resource listing representing the most recent and relevant articles, pho
 
 ***
 
-**GET** `frontpage/SECTION-ID` or `frontpage/SECTION-SLUG`
+**GET** `frontpage/section/SECTION-ID` or `frontpage/section/SECTION-SLUG`
 
 Parameters:
 * timestamp (optional) - format ???, default: `current_time`
