@@ -9,14 +9,12 @@ Returns resource listing representing the most recent and relevant articles, pho
 
 ***
 
-**GET** `frontpage/SECTION-ID` OR `frontpage/SECTION-SLUG`
+**GET** `frontpage/SECTION-ID` or `frontpage/SECTION-SLUG`
 
 Parameters:
 * timestamp (optional) - format ???, default: `current_time`
 
 Returns article listing representing the most recent and relevant articles in the given section for the given timestamp.
-
-
 
 ## Articles
 
