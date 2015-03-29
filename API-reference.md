@@ -7,20 +7,20 @@ Parameters:
 
 Returns resource listing representing the most recent and relevant articles, photos, and videos for the given timestamp.
 
-## Articles
-
-**GET** `articles/ARTICLE-ID`
-
-Returns article instance with given ID.
-
 ***
 
-**GET** `section/SECTION-ID/articles` OR `section/SECTION-SLUG/articles`
+**GET** `frontpage/SECTION-ID` OR `frontpage/SECTION-SLUG`
 
 Parameters:
 * timestamp (optional) - format ???, default: `current_time`
 
 Returns article listing representing the most recent and relevant articles in the given section for the given timestamp.
+
+## Articles
+
+**GET** `articles/ARTICLE-ID`
+
+Returns article instance with given ID.
 
 ***
 
