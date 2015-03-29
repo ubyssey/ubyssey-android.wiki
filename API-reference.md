@@ -15,7 +15,7 @@ Returns article instance with given ID.
 
 ***
 
-**GET** `section/SECTION-SLUG`
+**GET** `section/SECTION-ID/articles` OR `section/SECTION-SLUG/articles`
 
 Parameters:
 * timestamp (optional) - format ???, default: `current_time`
